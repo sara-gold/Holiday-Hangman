@@ -11,6 +11,7 @@ Game::Game(HolidayDisplay* display) : display(display), wrongGuesses(0) {
         return;
     }
 
+    // pick a word from the chosen holiday's list
     WordBank bank(display->getWordFile());
     if (bank.load()) {
         secretWord = bank.getRandomWord();
@@ -44,6 +45,7 @@ void Game::play() {
         }
     }
 
+    // show the picture after the last guess
     display->draw(wrongGuesses);
 
     if (isWon()) {

@@ -8,6 +8,7 @@
 using namespace std;
 
 int main() {
+    // seed the random word picker once
     srand(static_cast<unsigned int>(time(nullptr)));
     cout << "Holiday Hangman!" << endl;
     cout << "1. Christmas" << endl;
@@ -31,6 +32,7 @@ int main() {
     }
 
     {
+        // finish the round before deleting the display
         Game game(display);
         game.play();
     }
