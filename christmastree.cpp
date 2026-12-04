@@ -3,7 +3,7 @@
 using namespace std;
 
 ChristmasTree::ChristmasTree()
-    : HolidayDisplay("Christmas", 8, "christmas.txt") {}
+    : HolidayDisplay("Christmas", 8, "wordbank files/christmas.txt") {}
 
 // each layer is 3 rows. middle row has an ornament version and a plain one
 static const string TOP[3]    = { "     / \\",   "    /   \\",   "   /     \\" };

@@ -3,7 +3,7 @@
 using namespace std;
 
 Menorah::Menorah()
-    : HolidayDisplay("Hanukkah", 9, "hanukkah.txt") {
+    : HolidayDisplay("Hanukkah", 9, "wordbank files/hanukkah.txt") {
     for (int i = 0; i < 9; i++) {
         candles.push_back(Candle('|', i));
     }
